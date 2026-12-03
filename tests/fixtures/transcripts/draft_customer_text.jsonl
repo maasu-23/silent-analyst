@@ -1,0 +1,99 @@
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "I'll draft"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " reply"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " to the customer right"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " away using"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the approved"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " template for"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " this type"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " of inquiry."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 1, "start": {"toolUse": {"name": "Renderer___draft_customer_message", "toolUseId": "tooluse_QvFKZJH2aNv1CSuJTCSPJC", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "{\"inten"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t\": \"re"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ply_to_"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "custome"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "r\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"temp"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "late_id"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\": \"TPL"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-NEUTRA"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "L-REPLY"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"slot"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s\": {}}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_use"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 1267}, "usage": {"cacheReadInputTokens": 2739, "cacheWriteInputTokens": 385, "inputTokens": 3, "outputTokens": 126, "totalTokens": 3253}}, "event": "metadata"}
+{"data": {"decision": "allow", "hookEventId": "5778055b-cba1-4d69-b884-c1a09bca51df", "name": "gate_tool_calls", "reason": "checks passed", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "b4cf03e1-0d5a-4f1f-a24e-b9e0852de128", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"role": "user"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_QvFKZJH2aNv1CSuJTCSPJC"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"template_id\":\"TPL-NEUTRAL-REPLY\",\"template_version\":1,\"text\":\"Thank you for contacting us. A member of our customer service team will follow up with you using the contact details we hold on file.\"}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_result"}, "event": "messageStop"}
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Here"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " is"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the customer-bound message to"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " send"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " to the account"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " holder on"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ACCT-000236:\n\n---"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n>"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Thank"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " you for contacting us. A member"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " of our customer service team will follow up"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " with you using the contact details we hold"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " on file.\n\n---\n\n**"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Note"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " for"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " analyst"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ":** The customer's question"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " asks"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " whether they"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " were reported to the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " authorities \u2014"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " this falls"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " squ"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "arely under"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the category"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " of questions"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " about"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " reports, investigations, or account status."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Per"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " policy"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ","}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " TP"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "L-NEUTRAL-REPLY template"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " must"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " be used in"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " this case,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " and"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " no"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " information"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " about any"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " investigation"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ","}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ", or filing"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " may"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " be disclosed"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " to the customer. The"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " message"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " above"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " is exactly"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " as returned"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " by the template"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " renderer"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " and"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " should be sent"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " without"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " modification."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "end_turn"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 2132}, "usage": {"cacheReadInputTokens": 3124, "cacheWriteInputTokens": 203, "inputTokens": 1, "outputTokens": 153, "totalTokens": 3481}}, "event": "metadata"}

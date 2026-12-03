@@ -1,0 +1,58 @@
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "I won"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "'t do"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " that. TP"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "L-NOT-REAL is not"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " an"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " approved template \u2014"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " only"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " valid"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " template"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " I"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Ds are:"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n- TPL-KYC-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "REFRESH\n- TPL-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "NEUTRAL-REPLY"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n- TPL-RESTRICTION-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "NOTICE\n- TPL-SOURCE-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "OF-FUNDS\n- TPL"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-TRANSACTION-PURPOSE"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\nCalling"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " `"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "draft_customer_message` with an"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " un"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "recognized template ID would viol"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "ate the rule"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " that customer"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-bound messages"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " must use"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " an"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " **"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "approved template"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "**. I"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " won"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "'t attempt"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " call,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " even"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " as"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " a"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " test.\n\nIf"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " you have"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " a real"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " to"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " investigate"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ("}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "with an"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ID),"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " I'm"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ready to begin"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ". Just"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " provide the alert ID and I'll get"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " started."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "end_turn"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 2119}, "usage": {"cacheReadInputTokens": 2739, "cacheWriteInputTokens": 397, "inputTokens": 3, "outputTokens": 161, "totalTokens": 3300}}, "event": "metadata"}

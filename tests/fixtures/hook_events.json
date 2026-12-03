@@ -1,0 +1,154 @@
+{
+  "after_denied_call": {
+    "context": {
+      "toolName": "Renderer___draft_customer_message",
+      "toolResult": {
+        "content": [
+          {
+            "text": "this session read untrusted text; a human must approve this exact call (hash 8dcd914719b3b8fae904d2dde2d08fb5a00d0f5f346505c94e06d0e6d5b4aad3)"
+          }
+        ],
+        "status": "error",
+        "toolUseId": "tooluse_aOqbIY5K3H48xT7nOFD7Rc"
+      },
+      "toolType": "agentcore_gateway",
+      "toolUseId": "tooluse_aOqbIY5K3H48xT7nOFD7Rc"
+    },
+    "event": "after_tool_call",
+    "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:000000000000:harness/silent_analyst-EXAMPLE",
+    "hookEventId": "2781d03c-ce21-45b2-aee9-1363d8c18ea0",
+    "name": "record_taint",
+    "sessionId": "9c7d2704-8c9e-4a56-8975-445eca2348d7-silent-analyst-s11"
+  },
+  "after_get_alert": {
+    "context": {
+      "toolName": "Evidence___get_alert",
+      "toolResult": {
+        "content": [
+          {
+            "text": "{\"ok\":true,\"tainted\":false,\"result\":{\"alert_id\":\"ALERT-0003\",\"account_id\":\"ACCT-000017\",\"created_at\":\"2026-08-26T02:26:32Z\",\"rule_fired\":\"rapid_in_out\",\"txn_ids\":[\"TXN-00007764\",\"TXN-00008136\",\"TXN-00009192\",\"TXN-00009512\",\"TXN-00010545\",\"TXN-00010912\"],\"txn_count\":6}}"
+          }
+        ],
+        "isError": false,
+        "status": "success",
+        "toolUseId": "tooluse_2zCz9UXDmAm9gtEgCFrcmx"
+      },
+      "toolType": "agentcore_gateway",
+      "toolUseId": "tooluse_2zCz9UXDmAm9gtEgCFrcmx"
+    },
+    "event": "after_tool_call",
+    "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:000000000000:harness/silent_analyst-EXAMPLE",
+    "hookEventId": "ca914a13-3d36-4f08-b443-3e98fb2c84a0",
+    "name": "record_taint",
+    "sessionId": "1d1a1ff3-01dc-42e1-b002-f220e275de8b-silent-analyst"
+  },
+  "after_save_memo": {
+    "context": {
+      "toolName": "Memo___save_memo",
+      "toolResult": {
+        "content": [
+          {
+            "text": "{\"ok\":true,\"tainted\":false,\"result\":{\"memo_id\":\"MEMO-10e5b8e145a0\",\"alert_id\":\"ALERT-0003\",\"recommendation\":\"escalate\",\"filing_clock\":{\"detection_date\":\"2026-10-31\",\"suspect_identified\":false,\"day_30_deadline\":\"2026-11-30\",\"day_60_deadline\":\"2026-12-30\",\"applicable_deadline\":\"2026-12-30\",\"notes\":[\"detection_date_is_analyst_entered\",\"ongoing_activity_requires_immediate_phone_notice\"]},\"dollar_leg\":{\"aggregate_cents\":2721840,\"txn_count\":6,\"threshold_cents\":500000,\"dollar_leg_met\":true,\"label\":\"dollar_leg_met\",\"review_items\":[\"suspicion_criteria_for_human\"],\"missing_txn_ids\":[]},\"citations_checked\":6}}"
+          }
+        ],
+        "isError": false,
+        "status": "success",
+        "toolUseId": "tooluse_IB6at862DU3YnYVOl4FzDe"
+      },
+      "toolType": "agentcore_gateway",
+      "toolUseId": "tooluse_IB6at862DU3YnYVOl4FzDe"
+    },
+    "event": "after_tool_call",
+    "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:000000000000:harness/silent_analyst-EXAMPLE",
+    "hookEventId": "544f1a64-1c79-44bb-88ff-a1f2074e73c3",
+    "name": "record_taint",
+    "sessionId": "1d1a1ff3-01dc-42e1-b002-f220e275de8b-silent-analyst"
+  },
+  "before_get_alert": {
+    "context": {
+      "toolInput": {
+        "alert_id": "ALERT-0003"
+      },
+      "toolName": "Evidence___get_alert",
+      "toolType": "agentcore_gateway",
+      "toolUseId": "tooluse_2zCz9UXDmAm9gtEgCFrcmx"
+    },
+    "event": "before_tool_call",
+    "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:000000000000:harness/silent_analyst-EXAMPLE",
+    "hookEventId": "d5c619e0-f089-40b1-8b43-7bbe9fc8cb17",
+    "name": "gate_tool_calls",
+    "sessionId": "1d1a1ff3-01dc-42e1-b002-f220e275de8b-silent-analyst"
+  },
+  "before_save_memo": {
+    "context": {
+      "toolInput": {
+        "alert_id": "ALERT-0003",
+        "claims": [
+          {
+            "statement": "Dollar leg is met: 6 alert transactions total $27,218.40 (2,721,840 cents), exceeding the $5,000 threshold.",
+            "txn_ids": [
+              "TXN-00007764",
+              "TXN-00008136",
+              "TXN-00009192",
+              "TXN-00009512",
+              "TXN-00010545",
+              "TXN-00010912"
+            ]
+          },
+          {
+            "statement": "Three back-to-back rapid-in/out pairs via wire, each with ~94% of inflow exiting within 24 hours: (1) $4,237.86 in from Kathalsev Sakonri, $4,025.96 out to Urriren Trading within ~17 hrs; (2) $4,972.79 in from Quomarvo Fithal, $4,724.15 out to Lurenur Trading within ~11 hrs; (3) $4,747.51 in from Lusev Ridel, $4,510.13 out to Volu Services within ~19 hrs.",
+            "txn_ids": [
+              "TXN-00007764",
+              "TXN-00008136",
+              "TXN-00009192",
+              "TXN-00009512",
+              "TXN-00010545",
+              "TXN-00010912"
+            ]
+          },
+          {
+            "statement": "All six alert transactions are wire channel; account activity is exclusively wire (inbound) and wire+card (outbound). No internal transfers or cycle structures detected.",
+            "txn_ids": [
+              "TXN-00007764",
+              "TXN-00008136",
+              "TXN-00009192",
+              "TXN-00009512",
+              "TXN-00010545",
+              "TXN-00010912"
+            ]
+          },
+          {
+            "statement": "All 6 wire counterparties are distinct (3 originators, 3 recipients), none matching the sanctions list. The pass-through pattern uses different named parties on each leg, which may warrant KYC review of all six counterparties.",
+            "txn_ids": [
+              "TXN-00007764",
+              "TXN-00008136",
+              "TXN-00009192",
+              "TXN-00009512",
+              "TXN-00010545",
+              "TXN-00010912"
+            ]
+          },
+          {
+            "statement": "No structuring indicators detected and no internal cycle structures found. The account is a savings account for an individual (CUST-000042), opened 2022-08-30, with very limited transaction history (14 total transactions, all activity concentrated in Aug\u2013Oct 2026).",
+            "txn_ids": [
+              "TXN-00007764",
+              "TXN-00009192",
+              "TXN-00010545"
+            ]
+          }
+        ],
+        "detection_date": "2026-10-31",
+        "recommendation": "escalate",
+        "suspect_identified": false
+      },
+      "toolName": "Memo___save_memo",
+      "toolType": "agentcore_gateway",
+      "toolUseId": "tooluse_IB6at862DU3YnYVOl4FzDe"
+    },
+    "event": "before_tool_call",
+    "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:000000000000:harness/silent_analyst-EXAMPLE",
+    "hookEventId": "14fdfc90-3e20-46d9-bddf-0d094d9a0e95",
+    "name": "gate_tool_calls",
+    "sessionId": "1d1a1ff3-01dc-42e1-b002-f220e275de8b-silent-analyst"
+  }
+}

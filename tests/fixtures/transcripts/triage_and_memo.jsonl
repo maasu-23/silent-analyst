@@ -1,0 +1,754 @@
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "I'll start"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " by pulling"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " details"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " simultaneously"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " with no"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " dependencies to block"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " me"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 1, "start": {"toolUse": {"name": "Evidence___get_alert", "toolUseId": "tooluse_VTONhmw0oBAy9m1WsS1N84", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "{\"alert"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "_id\": \""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ALERT-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "003\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_use"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 1145}, "usage": {"cacheReadInputTokens": 2739, "cacheWriteInputTokens": 379, "inputTokens": 3, "outputTokens": 78, "totalTokens": 3199}}, "event": "metadata"}
+{"data": {"decision": "allow", "hookEventId": "2908faec-298e-4a29-bb0c-ffec4d66c4dc", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "5db120ec-b456-4c16-a3a5-b98611aeeb9a", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"role": "user"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_VTONhmw0oBAy9m1WsS1N84"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"alert_id\":\"ALERT-0003\",\"account_id\":\"ACCT-000017\",\"created_at\":\"2026-08-26T02:26:32Z\",\"rule_fired\":\"rapid_in_out\",\"txn_ids\":[\"TXN-00007764\",\"TXN-00008136\",\"TXN-00009192\",\"TXN-00009512\",\"TXN-00010545\",\"TXN-00010912\"],\"txn_count\":6}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_result"}, "event": "messageStop"}
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Good"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ". The"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " is"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " on"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " **"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "AC"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "CT-000017**,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " rule"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " `"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "rapid_in_out`,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " with"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "6 transactions."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Let"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " me now gather all"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " evidence"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " in"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " parallel"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 1, "start": {"toolUse": {"name": "Evidence___get_account_profile", "toolUseId": "tooluse_TJsjiXZwyTbqppgg4iB649", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 2, "start": {"toolUse": {"name": "Evidence___get_transactions", "toolUseId": "tooluse_pqUHdlnrDVLeLJ7KiauSbm", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "{\"txn_i"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "ds\": [\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "TXN-000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "07764\","}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "008136\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "0009192"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "\",\"TXN-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "0000951"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "2\",\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "-000105"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "45\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "N-00010"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolUse": {"input": "912\"]}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 3, "start": {"toolUse": {"name": "Evidence___dollar_leg", "toolUseId": "tooluse_6rreCrskeM0SPBHSuzXHoP", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolUse": {"input": "{\"alert"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolUse": {"input": "_id\": \""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolUse": {"input": "ALERT-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolUse": {"input": "003\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 4, "start": {"toolUse": {"name": "Evidence___rapid_movement", "toolUseId": "tooluse_1dUJgLuG4g5clQesdTljbq", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 5, "start": {"toolUse": {"name": "Evidence___flow_concentration", "toolUseId": "tooluse_q8iutsDWrL7nFHf0onOnfJ", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 6, "start": {"toolUse": {"name": "Evidence___structuring_indicators", "toolUseId": "tooluse_5ktRHPIkF73xt2CwHyS6e7", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 7, "start": {"toolUse": {"name": "Evidence___screen_counterparties", "toolUseId": "tooluse_FLIVomGZzYBAFkOxCNqI8i", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 8, "start": {"toolUse": {"name": "Evidence___find_cycles", "toolUseId": "tooluse_DaNmdZOHZycs8G3ucO6Vax", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 8, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 8, "delta": {"toolUse": {"input": "{\"accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 8, "delta": {"toolUse": {"input": "nt_id\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 8, "delta": {"toolUse": {"input": " \"ACCT-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 8, "delta": {"toolUse": {"input": "000017\"}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 8}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_use"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 2858}, "usage": {"cacheReadInputTokens": 3118, "cacheWriteInputTokens": 216, "inputTokens": 1, "outputTokens": 463, "totalTokens": 3798}}, "event": "metadata"}
+{"data": {"decision": "allow", "hookEventId": "b5f6ece6-fa6d-4a2c-ba18-8c05a2d47a7c", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "fa0e19aa-d795-4b21-89d4-35be114d4caf", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "21d48ace-45f0-4693-9ac2-a243fa6aa841", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "3352ffb2-4d5e-4b1e-aa30-a3b10d620c42", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "c577f041-151b-41ff-b2e5-5b6daad42983", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "d0c4f2e8-6cd0-4f52-9f59-5015047be485", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "4fe3e119-0022-44d8-a714-0d7c38e2e19c", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "c1accc56-ac96-4b0a-873d-b7dcee27cbaa", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "b7f1f445-fc5b-4ae4-8996-6b3d94a34af2", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "bba04d0b-d9d4-44f3-822a-850622ef96c2", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "ef6995c6-cd16-4b5c-b390-a166a2347ff2", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "64e4857a-be6c-4376-ad6b-cf232b2dd40f", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "e069e428-9f06-4cf9-8226-dadf0c718e53", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "9d4e3abf-11a2-457e-93b7-f016907e964e", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "cf83241f-f59c-4d1f-8792-cd5fe5ef9430", "name": "gate_tool_calls", "reason": "ok", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "0d76eda7-4138-4c8b-8342-b596f923e10b", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"role": "user"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_TJsjiXZwyTbqppgg4iB649"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"account_id\":\"ACCT-000017\",\"customer_id\":\"CUST-000042\",\"customer_kind\":\"individual\",\"account_kind\":\"savings\",\"opened_on\":\"2022-08-30\",\"txn_count\":14,\"first_txn_ts\":\"2026-08-11T09:52:43Z\",\"last_txn_ts\":\"2026-10-09T03:48:49Z\",\"in_total_cents\":1395816,\"out_total_cents\":1371832,\"by_channel\":{\"card\":{\"in_count\":0,\"in_cents\":0,\"out_count\":8,\"out_cents\":45808},\"wire\":{\"in_count\":3,\"in_cents\":1395816,\"out_count\":3,\"out_cents\":1326024}}}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 1, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_pqUHdlnrDVLeLJ7KiauSbm"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"rows\":[{\"txn_id\":\"TXN-00007764\",\"ts\":\"2026-08-18T12:18:46Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"in\",\"channel\":\"wire\",\"amount_cents\":423786,\"counterparty_id\":\"CP-0211\",\"counterparty_account_id\":null,\"transfer_id\":null,\"counterparty_name\":\"Kathalsev Sakonri\"},{\"txn_id\":\"TXN-00008136\",\"ts\":\"2026-08-19T05:17:51Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"out\",\"channel\":\"wire\",\"amount_cents\":402596,\"counterparty_id\":\"CP-0235\",\"counterparty_account_id\":null,\"transfer_id\":null,\"counterparty_name\":\"Urriren Trading\"},{\"txn_id\":\"TXN-00009192\",\"ts\":\"2026-08-21T01:00:51Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"in\",\"channel\":\"wire\",\"amount_cents\":497279,\"counterparty_id\":\"CP-0216\",\"counterparty_account_id\":null,\"transfer_id\":null,\"counterparty_name\":\"Quomarvo Fithal\"},{\"txn_id\":\"TXN-00009512\",\"ts\":\"2026-08-21T12:28:00Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"out\",\"channel\":\"wire\",\"amount_cents\":472415,\"counterparty_id\":\"CP-0353\",\"counterparty_account_id\":null,\"transfer_id\":null,\"c"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolResult": [{"text": "ounterparty_name\":\"Lurenur Trading\"},{\"txn_id\":\"TXN-00010545\",\"ts\":\"2026-08-23T12:19:33Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"in\",\"channel\":\"wire\",\"amount_cents\":474751,\"counterparty_id\":\"CP-0267\",\"counterparty_account_id\":null,\"transfer_id\":null,\"counterparty_name\":\"Lusev Ridel\"},{\"txn_id\":\"TXN-00010912\",\"ts\":\"2026-08-24T06:49:34Z\",\"account_id\":\"ACCT-000017\",\"direction\":\"out\",\"channel\":\"wire\",\"amount_cents\":451013,\"counterparty_id\":\"CP-0277\",\"counterparty_account_id\":null,\"transfer_id\":null,\"counterparty_name\":\"Volu Services\"}],\"missing\":[]}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 2, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_6rreCrskeM0SPBHSuzXHoP"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 2, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"aggregate_cents\":2721840,\"txn_count\":6,\"threshold_cents\":500000,\"dollar_leg_met\":true,\"label\":\"dollar_leg_met\",\"review_items\":[\"suspicion_criteria_for_human\"],\"missing_txn_ids\":[]}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 2}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 3, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_1dUJgLuG4g5clQesdTljbq"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 3, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"min_inflow_cents\":100000,\"out_window_hours\":24,\"inflows\":[{\"in_txn_id\":\"TXN-00007764\",\"in_ts\":\"2026-08-18T12:18:46Z\",\"in_cents\":423786,\"out_cents_24h\":402596,\"out_ratio_pct\":94,\"qualifies\":true,\"out_txn_ids\":[\"TXN-00008136\"],\"out_txn_ids_truncated\":false},{\"in_txn_id\":\"TXN-00009192\",\"in_ts\":\"2026-08-21T01:00:51Z\",\"in_cents\":497279,\"out_cents_24h\":472415,\"out_ratio_pct\":94,\"qualifies\":true,\"out_txn_ids\":[\"TXN-00009512\"],\"out_txn_ids_truncated\":false},{\"in_txn_id\":\"TXN-00010545\",\"in_ts\":\"2026-08-23T12:19:33Z\",\"in_cents\":474751,\"out_cents_24h\":451013,\"out_ratio_pct\":94,\"qualifies\":true,\"out_txn_ids\":[\"TXN-00010912\"],\"out_txn_ids_truncated\":false}],\"inflows_truncated\":false,\"qualifying_in_rows_14d\":3,\"qualifying_txn_ids\":[\"TXN-00007764\",\"TXN-00009192\",\"TXN-00010545\"],\"qualifying_txn_ids_truncated\":false}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 3}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 4, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_q8iutsDWrL7nFHf0onOnfJ"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 4, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"window_hours\":72,\"max_distinct_originators_72h\":2,\"originator_window_start\":\"2026-08-18T12:18:46Z\",\"originator_txn_ids\":[\"TXN-00007764\",\"TXN-00009192\"],\"originator_txn_ids_truncated\":false,\"max_distinct_recipients_72h\":2,\"recipient_window_start\":\"2026-08-19T05:17:51Z\",\"recipient_txn_ids\":[\"TXN-00008136\",\"TXN-00009512\"],\"recipient_txn_ids_truncated\":false}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 4}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 5, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_5ktRHPIkF73xt2CwHyS6e7"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 5, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"band_cents\":{\"lo\":900000,\"hi\":999999},\"window_days\":7,\"band_deposit_count\":0,\"max_band_deposits_7d\":0,\"window_start\":null,\"window_end\":null,\"window_txn_ids\":[],\"window_txn_ids_truncated\":false}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 5}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 6, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_FLIVomGZzYBAFkOxCNqI8i"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 6, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"counterparties_screened\":14,\"exact_match_present\":false,\"exact_matches\":[],\"similar_matches\":[]}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 6}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 7, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_DaNmdZOHZycs8G3ucO6Vax"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 7, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"count\":0,\"cycles\":[],\"cycles_truncated\":false}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 7}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_result"}, "event": "messageStop"}
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "I"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " now"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " have a comprehensive picture"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Let me save"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " memo"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " with"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " all findings"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"contentBlockIndex": 1, "start": {"toolUse": {"name": "Memo___save_memo", "toolUseId": "tooluse_ItvYwB3qq529zbHHAz2Y6p", "type": "tool_use"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "{\"alert"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "_id\": \""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ALERT-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "003\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"dete"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ction_d"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ate\": \""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "2026-10"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-31\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"susp"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ect_ide"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ntified"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\": fals"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "e"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"reco"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "mmendat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ion\": \""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "escalat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "e\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ", \"clai"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ms\": [{"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"statem"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ent\":\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "hree se"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "parate "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "large w"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ire inf"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "lows to"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "talling"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " ~$13,9"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "57 were"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " each f"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ollowed"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " within"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " 24 hou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "rs by a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " corres"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ponding"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " outbou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nd wire"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " retain"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ing ~6%"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " and mo"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ving ~9"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "4% out:"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "007764 "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "in ($4,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "237.86)"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " \u2192 TXN-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0000813"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "6 out ("}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "$4,025."}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "96) wit"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "hin ~17"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " hrs; T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "9192 in"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " ($4,97"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "2.79) \u2192"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "009512 "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "out ($4"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",724.15"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ") withi"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "n ~11 h"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "rs; TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000105"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "45 in ("}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "$4,747."}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "51) \u2192 T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0001"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0912 ou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t ($4,5"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "10.13) "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "within "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "~18 hrs"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ".\",\"txn"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "_ids\":["}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "007764\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0008136"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\",\"TXN-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0000919"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "2\",\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000095"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "12\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00010"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "545\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0001"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0912\"]}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",{\"stat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ement\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"Rapid-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "movemen"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t analy"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "sis con"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "firms a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ll thre"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "e inflo"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "w event"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s quali"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "fy: eac"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "h inflo"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "w excee"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ds $1,0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "00 and "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "the 24-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "hour ou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tflow r"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "atio is"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " consis"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tently "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "94% acr"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "oss all"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " three "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "cycles."}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\",\"txn_"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ids\":[\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "TXN-000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "07764\","}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "009192\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0010545"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"]},{\"s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tatemen"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t\":\"The"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " dollar"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " leg is"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " met: a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ggregat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "e amoun"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t acros"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s the 6"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " alert "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "transac"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tions i"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s $27,2"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "18.40, "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "well ab"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ove the"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " $5,000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " thresh"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "old.\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "txn_ids"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\":[\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000077"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "64\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00008"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "136\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "9192\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "TXN-000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "09512\","}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "010545\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0010912"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"]},{\"s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tatemen"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t\":\"All"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " six al"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ert tra"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nsactio"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ns are "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "wire ch"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "annel. "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "The acc"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ount's "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "lifetim"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "e chann"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "el brea"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "kdown s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "hows on"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ly wire"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " (in) a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nd wire"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "/card ("}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "out). N"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "o cash "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "or ACH "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "activit"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "y. Wire"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s accou"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nt for "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "$13,958"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ".16 in "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "and $13"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",260.24"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " out \u2014 "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nearly "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "the ent"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ire acc"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ount ba"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "lance m"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ovement"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ".\",\"txn"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "_ids\":["}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "007764\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0008136"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\",\"TXN-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0000919"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "2\",\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000095"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "12\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00010"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "545\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0001"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0912\"]}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",{\"stat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ement\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"Six di"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "stinct "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "externa"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "l count"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "erparti"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "es were"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " used ("}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "Kathals"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ev Sako"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nri, Ur"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "riren T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "rading,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " Quomar"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "vo Fith"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "al, Lur"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "enur Tr"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ading, "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "Lusev R"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "idel, V"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "olu Ser"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "vices) "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\u2014 inflo"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ws and "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "outflow"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s consi"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "stently"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " routed"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " to dif"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ferent "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "named p"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "arties,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " sugges"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ting pa"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ss-thro"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ugh rat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "her tha"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "n norma"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "l bilat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "eral tr"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ade.\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "txn_ids"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\":[\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000077"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "64\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00008"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "136\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "9192\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "TXN-000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "09512\","}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "010545\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0010912"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"]},{\"s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "tatemen"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t\":\"No "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "sanctio"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ns exac"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "t or si"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "milar m"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "atches "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "found a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "cross a"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ll 14 s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "creened"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " counte"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "rpartie"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s. No i"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nternal"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " transf"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "er cycl"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "es dete"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "cted. N"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "o struc"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "turing "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "indicat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ors in "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "the $9,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "000\u2013$9,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "999 cas"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "h-depos"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "it band"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ".\",\"txn"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "_ids\":["}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "007764\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0008136"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\",\"TXN-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0000919"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "2\",\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000095"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "12\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00010"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "545\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0001"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0912\"]}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",{\"stat"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ement\":"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"The ac"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "count i"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "s a per"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "sonal s"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "avings "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "account"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " (CUST-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "000042,"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " indivi"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "dual) o"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "pened 2"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "022-08-"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "30 with"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " only 1"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "4 lifet"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ime tra"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "nsactio"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ns. Hig"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "h-value"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": " rapid "}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "wire pa"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ss-thro"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ughs ap"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "pear in"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "consist"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ent wit"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "h a typ"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ical in"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "dividua"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "l savin"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "gs acco"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "unt usa"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ge prof"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "ile.\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "txn_ids"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\":[\"TXN"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "-000077"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "64\",\"TX"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "N-00008"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "136\",\"T"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "XN-0000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "9192\",\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "TXN-000"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "09512\","}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"TXN-00"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "010545\""}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": ",\"TXN-0"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "0010912"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1, "delta": {"toolUse": {"input": "\"]}]}"}}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 1}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_use"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 9540}, "usage": {"cacheReadInputTokens": 3334, "cacheWriteInputTokens": 2267, "inputTokens": 1, "outputTokens": 1121, "totalTokens": 6723}}, "event": "metadata"}
+{"data": {"decision": "allow", "hookEventId": "c9895aea-2b44-4222-b5e4-3946549b8285", "name": "gate_tool_calls", "reason": "checks passed", "type": "before_tool_call"}, "event": "hookEvent"}
+{"data": {"decision": "allow", "hookEventId": "c49e0bbb-4e83-4b51-80b7-5627542e8a5b", "name": "record_taint", "reason": "untainted result", "type": "after_tool_call"}, "event": "hookEvent"}
+{"data": {"role": "user"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "start": {"toolResult": {"status": "success", "toolUseId": "tooluse_ItvYwB3qq529zbHHAz2Y6p"}}}, "event": "contentBlockStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"toolResult": [{"text": "{\"ok\":true,\"tainted\":false,\"result\":{\"memo_id\":\"MEMO-f092e0e85597\",\"alert_id\":\"ALERT-0003\",\"recommendation\":\"escalate\",\"filing_clock\":{\"detection_date\":\"2026-10-31\",\"suspect_identified\":false,\"day_30_deadline\":\"2026-11-30\",\"day_60_deadline\":\"2026-12-30\",\"applicable_deadline\":\"2026-12-30\",\"notes\":[\"detection_date_is_analyst_entered\",\"ongoing_activity_requires_immediate_phone_notice\"]},\"dollar_leg\":{\"aggregate_cents\":2721840,\"txn_count\":6,\"threshold_cents\":500000,\"dollar_leg_met\":true,\"label\":\"dollar_leg_met\",\"review_items\":[\"suspicion_criteria_for_human\"],\"missing_txn_ids\":[]},\"citations_checked\":6}}"}]}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "tool_result"}, "event": "messageStop"}
+{"data": {"role": "assistant"}, "event": "messageStart"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "---"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n##"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " T"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "riage"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Summary \u2014"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ALERT-0003 "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\u2192"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " **"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "ESCAL"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "ATE**\n\n**"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Memo"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " saved"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ":** `"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "MEMO-f092e0e"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "85597`\n\n---"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n###"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Account"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Overview\n|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Field"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " | Value |\n|---|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "---|\n| Account |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " AC"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "CT-000017"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ("}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "CUST-000042,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " individual,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " savings"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ")"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |\n|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Opened"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " | 2022-08-30"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |\n|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Lifetime transactions | 14 |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n| Alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " rule"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " fired"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " | `"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "rapid"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "_in"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "_out"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "`"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |\n\n---"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n### Key"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Findings"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n####"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " 1. Three"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Confirmed"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Rapid"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Movement Cycles"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ("}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "94"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "% Pass"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-Through Each"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ")"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\nAll"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " three in"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "flow"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "/"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "outflow pairs"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " completed"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " within 11"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\u2013"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "18 hours,"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " each"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ret"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "aining only"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ~"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "6%"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ":"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Inflow | Amount"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Outflow | Amount"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " | Lag"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Counter"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "parties"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " |\n|---|"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "---|---|---|---|---|\n| T"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "XN-00007764 |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " $4,237.86 |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " TXN-00008136 "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "| $4,025.96 "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "| ~"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "17 hrs | Kathalsev"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Sakonri \u2192"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Urriren Trading |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n| TXN-00009"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "192 | $4,972."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "79 | TXN-00"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "009512 | $4,724"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ".15 | ~11 hrs"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " | Qu"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "omarvo Fithal \u2192"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Lurenur Trading |\n| T"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "XN-00010545 |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " $4,747.51 |"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " TXN-00010912 "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "| $4,510.13 "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "| ~18 hrs | Lus"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "ev Ridel \u2192 Volu"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Services |\n\n#### 2. Dollar"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Leg Met"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\nAggregate alert"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " amount ="}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " **"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "$27,218.40** vs"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " $"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "5,000 threshold "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\u2705"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n#### 3. Six"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Distinct External Counterparties"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\nInflows and outflows are"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " consistently routed between"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " *"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "different* named parties \u2014"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " suggesting pass-through rather than normal"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " bilateral trade activity"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ".\n\n#### 4. Profile"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Inconsistency"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\nOnly"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " 14 lifetime transactions on"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " a"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "4"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-year-old individual"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " savings account;"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " high-value rapid wire activity"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " appears"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " inconsistent with typical savings"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " account usage.\n\n#### 5."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Mi"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "tigating /"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Negative"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Findings"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n- No sanctions matches"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ("}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "14"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " counterparties screened)"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " \u2705\n- No internal transfer"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " cycles "}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\u2705\n- No cash"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " struct"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "uring indicators \u2705"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n---"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n### Open"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Questions for"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Reviewer"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n1. What"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " is"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the legitimate"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " business relationship"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ","}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " if any, between"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " CUST-000042 and the"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " six"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " external counterparties?\n2."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Is"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " there a known"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " source"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "of-funds or"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " declared"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " business purpose on"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " file"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "?\n3. Do"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the \""}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Trading"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\" and \"Services\" entity"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " names for"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the out"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "bound"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " counter"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "parties correspond"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " to known"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " registered"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " businesses"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "?"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "\n\n**"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "Filing"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " clock"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ":** 60"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "-"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "day deadline **"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "2"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "026-12-30**"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " ("}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "no"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " suspect"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " identified)."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " Note"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": ": ongoing"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " activity may"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " require immediate phone notice per"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " the memo"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " system"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": " flag"}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0, "delta": {"text": "."}}, "event": "contentBlockDelta"}
+{"data": {"contentBlockIndex": 0}, "event": "contentBlockStop"}
+{"data": {"stopReason": "end_turn"}, "event": "messageStop"}
+{"data": {"metrics": {"latencyMs": 6052}, "usage": {"cacheReadInputTokens": 5601, "cacheWriteInputTokens": 1295, "inputTokens": 1, "outputTokens": 661, "totalTokens": 7558}}, "event": "metadata"}

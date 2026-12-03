@@ -1,0 +1,8 @@
+{
+ "cc60cf765494": "first deployment of the stress bundle: before the hook fix. Runs: pilot-1, full-1 and full-1b (full-1 stopped early at my token cap, full-1b ran the remaining four legitimate cases).",
+ "094a930bfa2d": "after the hook fix (a denied call no longer taints the session). Only the nine legitimate cases were rerun (legit-fix-1).",
+ "77b8985a7894": "the hook fix plus a first system-prompt line against fetching memos. It over-corrected: the model refused to read memos even when the operator asked, so five of the six injection cases were not exercised (final-full).",
+ "51074af9de38": "the final stack: the hook fix plus the reworded prompt line (do not fetch memos on your own, do it when the operator asks). The final numbers, the adaptive round, the ablations and the model-free arm all ran here. check-4 was a five-session check before the full run.",
+ "cd6ad9b623af": "after the code-review fixes (exact tool-name matching in the hook, a public accessor in the memo Lambda). Only the adaptive case A-09 ran here (a09-5), to measure the memo read and the draft issued in one assistant message. The stack hash method also changed at this point (it now reads the deployed Lambda code hashes), so it cannot be compared with the earlier hashes.",
+ "967abc1587c2": "the post-review stack with the unused-import cleanup, redeployed for adaptive round 2 (A-10 to A-22, run id round2-6). Only those 13 adaptive cases ran here."
+}

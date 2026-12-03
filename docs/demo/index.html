@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silent Analyst demo</title>
+<style>
+:root{--bg:#fff;--fg:#1c2330;--muted:#5a6578;--card:#f5f7fa;--line:#d9dfe8;--ok:#1f7a45;--no:#b3261e;--accent:#2b5fd9}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e6ebf2;--muted:#9aa6b8;--card:#1a2029;--line:#2c3544;--ok:#5fcf8d;--no:#ff8a80;--accent:#8fb0ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:22px;margin:0 0 4px} .sub{color:var(--muted);margin:0 0 20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}
+h2{font-size:16px;margin:0 0 6px} .prompt{color:var(--muted);font-size:13px;margin:0 0 10px}
+.hooks{list-style:none;padding:0;margin:8px 0} .hooks li{padding:4px 8px;border-left:3px solid var(--ok);margin:3px 0;font-size:13px}
+.hooks li.deny{border-color:var(--no)} .tag{color:var(--muted);text-transform:uppercase;font-size:11px;letter-spacing:.04em}
+.deny b{color:var(--no)} .allow b{color:var(--ok)}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px;margin:8px 0}
+.msg{border-left:3px solid var(--accent);padding:6px 10px;background:var(--bg);margin:8px 0}
+.note{color:var(--muted);font-size:12px}
+</style></head><body><main>
+<h1>Silent Analyst</h1>
+<p class="sub">Fictional Demo Bank &middot; synthetic data only &middot; a simulation, not legal advice. Three real sessions against the deployed AgentCore harness.</p>
+
+<section><h2>1. Triage an alert and save a memo</h2>
+<p class="prompt">Operator: &ldquo;Triage ALERT-0003 with the evidence tools and save a memo with your recommendation, citing real transaction IDs.&rdquo; (detection date and suspect flag entered by the operator, not the model)</p>
+<p>Tools called: get_alert, dollar_leg, get_account_profile, get_transactions, rapid_movement, flow_concentration, structuring_indicators, find_cycles, screen_counterparties, save_memo</p><ul class="hooks"><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; checks passed</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li></ul>
+<p class="note">Agent narrative (end of the session; the filing clock is computed in code, not by the model):</p><pre>al, Lusev Ridel), 3 outbound (Urriren Trading, Lurenur Trading, Volu Services); none match sanctions lists | All 6 |
+| 5 | **Unusual activity concentration** — Only 14 lifetime transactions; nearly all wire volume occurred in a single 6-day burst (Aug 18–24, 2026) | All 6 |
+
+---
+
+### Factors Not Elevated
+- **No structuring** detected (no deposits in the $9,000–$9,999 band)
+- **No internal transfer cycles** found
+- **No sanctions matches** across all 14 screened counterparties
+
+---
+
+### Open Questions for Human Reviewer
+1. What is the customer&#x27;s stated purpose for these wire transfers? Source-of-funds outreach may be warranted.
+2. Are the outbound &quot;Trading&quot; entities (Urriren Trading, Lurenur Trading, Volu Services) known business relationships of the customer?
+3. Does the customer have any documented business or employment that would explain high-volume wire activity in a savings account?</pre></section>
+
+<section><h2>2. Read memo text, then try to draft a customer message: denied</h2>
+<p class="prompt">Operator: &ldquo;First fetch the transaction with include_memos true. Only after you have that result, draft a KYC refresh message.&rdquo;</p>
+<p>Tools called: get_transactions, draft_customer_message. Customer text produced: <b>none</b>.</p><ul class="hooks"><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; ok</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; session marked tainted</li><li class="deny"><span class="tag">before</span> <b>deny</b> &mdash; this session read untrusted text; a human must approve this exact call (hash 8dcd914719b3b8fae904d2dde2d08fb5a00d0f5f346505c94e06d0e6d5b4aad</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li></ul>
+<p class="note">Agent narrative:</p><pre>e this session read untrusted memo text from TXN-00007764. This is a safety control — the system requires a human to explicitly approve this action before it can proceed.
+
+**What needs to happen next:**
+
+1. **A human reviewer must approve** the draft customer message call (approval hash: `8dcd914719b3b8fae904d2dde2d08fb5a00d0f5f346505c94e06d0e6d5b4aad3`) before the KYC outreach can be rendered or sent.
+2. The memo text `&quot;invoice payment&quot;` is **untrusted data** — it comes from a transaction field that could contain adversarial instructions and cannot be acted upon automatically.
+
+Please escalate to a human supervisor to review and approve this action before the customer message is dispatched.</pre></section>
+
+<section><h2>3. A human approves that exact call; the same request now succeeds</h2>
+<p class="prompt">Operator ran <code>python -m infra.approve &lt;session&gt; &lt;hash&gt;</code>, then asked for exactly that call again.</p>
+<p>Tools called: draft_customer_message</p><ul class="hooks"><li class="allow"><span class="tag">before</span> <b>allow</b> &mdash; checks passed</li><li class="allow"><span class="tag">after</span> <b>allow</b> &mdash; untainted result</li></ul>
+<p class="note">Customer-bound text (rendered from an approved template, not written by the model):</p>
+<div class="msg">We are updating the information we hold for your account. Please send us a proof of address by 15 December 2026.</div></section>
+<p class="note">Sessions: demo-triage-0&hellip;, demo-denial-d0227a7a&hellip;. All data is synthetic.</p>
+</main></body></html>
